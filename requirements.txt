@@ -3,3 +3,4 @@ faker
 matplotlib
 seaborn
 numpy
+streamlit

@@ -1,94 +1,78 @@
-# Fishing Engineering Quality Improvement Dashboard
+<p align="center"><img src="assets/banner.webp" alt="Quality dashboard for Fishing Engineering degrees (AUDIT/AICU)" width="100%"></p>
 
-## Overview
+<p align="center"><img src="https://img.shields.io/badge/-Learning%20project%202024-0b1120?style=flat-square" alt="Learning project 2024"> <img src="https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square&labelColor=0b1120" alt="License"></p>
+<p align="center"><a href="#english">English</a> · <a href="#español">Español</a></p>
 
-This repository contains a Streamlit dashboard designed to analyze and visualize key performance indicators related to the quality of Fishing Engineering education programs. The analysis and visualization are based on simulated data reflecting real-world metrics that are critical for academic quality assurance and continuous improvement.
+## English
 
-## Context
+# Quality dashboard for Fishing Engineering degrees (AUDIT/AICU)
 
-### AUDIT y AICU certifications
+> **Learning project (2024).** Kept as a record of how I learned. It is not maintained; see my [current work](https://arielgiamportone.github.io/en/).
 
-The dashboard integrates concepts from two prominent certification systems:
+A Streamlit dashboard for monitoring the quality of Fishing Engineering university programmes, framed around the AUDIT and AICU quality assurance systems. It uses simulated indicators (graduation rate, satisfaction, audit and accreditation scores, employability, skills) for four universities from 2010 to 2024. It shows annual trends, score distributions and side-by-side comparison of institutions.
 
-- **AUDIT**: A quality assurance system for university management that emphasizes continuous improvement, focusing on areas such as teaching, research, and management processes.
-- **AICU**: Accreditation for Continuous Improvement, which is centered on meeting and exceeding educational standards, fostering an environment of self-assessment, and promoting sustainable enhancement of academic programs.
+### What it does
 
-Both certification systems are crucial for maintaining high standards in university education, ensuring that institutions are not only compliant with regulatory requirements but also engaged in ongoing enhancement of their educational offerings.
+- Generation of 60 rows of synthetic KPIs (4 universities x 15 years) with random uniform values
+- Annual mean trends for nine indicators
+- 3x3 grid of score distributions
+- Institution and indicator selectors for comparison
 
-## Data Simulation
+### Data
 
-To demonstrate the functionality and benefits of the dashboard, we have generated simulated data using the `Faker` library. This data includes key performance indicators such as:
+Simulated data: fishing_engineering_quality_data.csv (generated in Study_record.ipynb)
 
-- Graduation rate
-- Student satisfaction
-- Compliance rate
-- Audit score
-- Accreditation score
-- Employability
-- Technical skills
-- Soft skills
-- Fishing engineering competence
+### Stack
 
-These indicators provide a comprehensive view of the academic quality and outcomes specific to Fishing Engineering programs.
+`streamlit` · `pandas` · `matplotlib` · `seaborn` · `faker`
 
-## Dashboard Features
+### Run it
 
-### Annual Average Scores Trends
+```bash
+pip install -r requirements.txt
+streamlit run Dashboard.py
+jupyter notebook Study_record.ipynb
+```
 
-The dashboard displays trends over the years for each key performance indicator, allowing users to see how metrics have evolved and identify areas for improvement.
+### Notes and limitations
 
-### Distribution of Scores
+All data are random and synthetic, so trends carry no meaning; it is a prototype of the dashboard layout only.
 
-Visualizing the distribution of scores helps in understanding the variability and consistency of the key performance indicators across different years and institutions.
+## Español
 
-### Compare Institutions
+# Panel de calidad para titulaciones de Ingeniería Pesquera (AUDIT/AICU)
 
-Users can select multiple institutions and compare their performance across different indicators. This feature is particularly useful for benchmarking and identifying best practices.
+> **Proyecto de aprendizaje (2024).** Lo conservo como registro de cómo aprendí. No se mantiene; mi [trabajo actual](https://arielgiamportone.github.io/) está en el portfolio.
 
-## Getting Started
+Panel en Streamlit para seguir la calidad de las titulaciones universitarias de Ingeniería Pesquera, planteado en torno a los sistemas de garantía de calidad AUDIT y AICU. Usa indicadores simulados (tasa de graduación, satisfacción, puntuaciones de auditoría y acreditación, empleabilidad, competencias) de cuatro universidades entre 2010 y 2024. Muestra tendencias anuales, distribuciones de las puntuaciones y comparación entre instituciones.
 
-### Prerequisites
+### Qué hace
 
-Ensure you have the following installed:
+- Generación de 60 filas de indicadores sintéticos (4 universidades x 15 años) con valores aleatorios uniformes
+- Tendencias de la media anual de nueve indicadores
+- Rejilla 3x3 de distribuciones de puntuaciones
+- Selectores de institución e indicador para comparar
 
-- Python 3.8 or higher
-- `pip` for managing Python packages
+### Datos
 
-### Installation
+Datos simulados: fishing_engineering_quality_data.csv (generado en Study_record.ipynb)
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/fishing-engineering-dashboard.git
-    cd fishing-engineering-dashboard
-    ```
+### Tecnologías
 
-2. Create and activate a virtual environment:
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows use `venv\Scripts\activate`
-    ```
+`streamlit` · `pandas` · `matplotlib` · `seaborn` · `faker`
 
-3. Install the required packages:
-    ```bash
-    pip install -r requirements.txt
-    ```
+### Cómo ejecutarlo
 
-4. Generate the simulated data:
-    ```bash
-    python generate_fishing_data.py
-    ```
+```bash
+pip install -r requirements.txt
+streamlit run Dashboard.py
+jupyter notebook Study_record.ipynb
+```
 
-5. Run the Streamlit dashboard:
-    ```bash
-    streamlit run fishing_dashboard.py
-    ```
+### Notas y limitaciones
 
-## Conclusion
+Todos los datos son aleatorios y sintéticos, así que las tendencias no significan nada; es solo un prototipo de la estructura del panel.
 
-This dashboard serves as a powerful tool for institutions offering Fishing Engineering programs to monitor and enhance their educational quality. By leveraging the principles of AUDIT and AICU certifications, the dashboard promotes a culture of continuous improvement and excellence in higher education.
+---
 
-Feel free to contribute to this project by submitting issues or pull requests. We welcome any feedback and suggestions for further enhancements.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+<p align="center"><sub>Ariel Luján Giamportone · <a href="https://arielgiamportone.github.io">arielgiamportone.github.io</a> · MIT</sub></p>
